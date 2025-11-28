@@ -1,0 +1,8 @@
+{
+  "name": "SmartTriage Health Assistant",
+  "description": "An offline-first, AI-powered triage system for rural clinics designed to streamline patient intake and prioritization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
